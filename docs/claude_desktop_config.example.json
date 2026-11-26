@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "quote-desk": {
+      "command": "/absolute/path/to/quote-desk/.venv/bin/python",
+      "args": ["-m", "quote_desk.mcp_server"],
+      "env": {
+        "QUOTE_DB": "/absolute/path/to/quote-desk/runtime/quotes.db",
+        "QUOTE_EMBEDDING": "hash"
+      }
+    }
+  }
+}

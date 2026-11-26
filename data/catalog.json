@@ -1,0 +1,5 @@
+[
+  {"sku":"BR-100","name":"Steel mounting bracket","unit_cents":1250,"stock":120,"lead_days":3},
+  {"sku":"FL-220","name":"Stainless steel flange","unit_cents":3850,"stock":30,"lead_days":5},
+  {"sku":"GS-310","name":"Industrial gasket","unit_cents":475,"stock":500,"lead_days":2}
+]

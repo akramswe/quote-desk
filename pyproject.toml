@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quote-desk"
+version = "0.1.0"
+description = "Quotation review workflow for a small industrial supplier"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.12,<2"]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+quote-desk = "quote_desk.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["quote_desk*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
